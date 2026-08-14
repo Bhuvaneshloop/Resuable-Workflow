@@ -1,0 +1,14 @@
+name: Greeting
+on: 
+  workflow_call:
+     inputs:
+       name:
+         description: The run-name
+         type: string
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: greeting the user
+        run: echo "Hellow Hi ${ inputs.name }" 
